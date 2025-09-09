@@ -1,0 +1,2 @@
+1 - Incoming orders from customers will be sent to SAP asynchronously, and 'orders.placed' Kafka topic is used for this.
+2 - Created order events from SAP reaching to Kafka over SAP cloud integrations will be placed onto 'orders.placed' Kafka topic and these will be consumed by order microservice to update integration layer's local order records.
