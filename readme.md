@@ -10,3 +10,4 @@ Please go through the folders in numerical order:
 4. **Microservices Design** – high-level design of Payment microservices.  
 5. **API Design** – details of system and experience APIs with request/response handling.  
 6. **Kafka Topics and Message Contracts** – message payload definitions.  
+6. **Code** – Sample code
